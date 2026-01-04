@@ -1,0 +1,32 @@
+Starting server FIFO
+Creating host thread
+Creating session manager threadsConnection request found
+New client wants session: req pipe: /tmp/1_request; notif pipe: /tmp/1_notification
+Opening client notif FIFO: /tmp/1_notification
+Opening client req FIFO: /tmp/1_request
+Sending confirmation message to client 1
+Added new client with id 1
+DIM = 6 x 6
+TEMPO = 500
+MON file: lvl/2.m
+Line: XXoXXX
+Line: XoooXX
+Line: XoXoXX
+Line: Xooo@X
+Line: XooooX
+Line: XXXXXX
+Ghost passo: 1
+Ghost Pos = 2 x 3
+Updating board for client 1
+Updating board for client 1
+Updating board for client 1
+Updating board for client 1
+Client 1 sent command: S
+Updating board for client 1
+Updating board for client 1
+Client 1 sent command: D
+Updating board for client 1
+Updating board for client 1
+Caught SIGINT signal
+Shutting down server
+Server shutdown complete

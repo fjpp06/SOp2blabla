@@ -1,0 +1,23 @@
+Creating client FIFOs
+Opening server registration FIFO
+Sending connection request to server: req pipe: /tmp/1_request; notif pipe: /tmp/1_notification
+Opening notification FIFO for receiving updates: /tmp/1_notification
+Opening request FIFO for sending commands: /tmp/1_request
+Request accepted
+Receiving update
+Receiving update
+Receiving update
+Receiving update
+Command: S
+Sending play request to server: S
+Receiving update
+Receiving update
+Command: D
+Sending play request to server: D
+Receiving update
+Receiving update
+Receiving update
+Server disconnected (EOF)
+Returning receiver thread...
+Disconnecting from server
+Done
